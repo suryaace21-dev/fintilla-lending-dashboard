@@ -1,0 +1,56 @@
+# Fintilla Lending Dashboard - root .gitignore (Next.js frontend + FastAPI backend)
+
+# ---------------------------------------------------------------------------
+# Frontend (Next.js)
+# ---------------------------------------------------------------------------
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/coverage/
+frontend/*.tsbuildinfo
+frontend/next-env.d.ts
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/.pnpm-debug.log*
+frontend/.vercel
+
+# ---------------------------------------------------------------------------
+# Backend (FastAPI / Python)
+# ---------------------------------------------------------------------------
+backend/venv/
+backend/.pytest_cache/
+backend/fintilla.db
+**/__pycache__/
+*.pyc
+*.pyo
+
+# ---------------------------------------------------------------------------
+# Environment variables / secrets - never commit these
+# ---------------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+frontend/.env.local
+*.pem
+*.key
+credentials.json
+secrets.json
+secrets.yaml
+secrets.yml
+
+# ---------------------------------------------------------------------------
+# IDE / editor files
+# ---------------------------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ---------------------------------------------------------------------------
+# OS / system files
+# ---------------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
